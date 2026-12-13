@@ -1,0 +1,8 @@
+private/
+__pycache__/
+*.pyc
+*.safetensors
+!/release/adapter_model.safetensors
+/runs/*/adapter/
+/runs/*/*.log
+/Qwen4-Recover-pilot.zip
