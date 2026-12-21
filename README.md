@@ -36,3 +36,7 @@ A single fixed schema, small vocabulary, synthetic templates and deterministic g
 | docs/ | Experiment notes |
 
 For a new run, create a fresh directory under runs, enter it and use `python ../../src/train.py`. Keep credentials, raw logs and local SSH files out of releases.
+
+## License
+
+MIT for the code and adapter in this repository, see [LICENSE](LICENSE). The adapter is trained on `Qwen/Qwen4-35B-A3B` (Apache-2.0); see [licenses/](licenses/README.md) for the base-model notice.
